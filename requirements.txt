@@ -1,0 +1,9 @@
+python-bidi==0.4.2
+PyQt5
+opencv-python
+numpy
+PyMuPDF
+scikit-learn
+flask
+werkzeug
+easyocr
